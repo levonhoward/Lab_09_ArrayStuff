@@ -109,6 +109,12 @@ public class Main
         System.out.println("Average of dataPoints is: " + getAverage(dataPoints));
     }
 
+    /**
+     * A method to get the average of the values in an int array
+     *
+     * @param values An array of integers
+     * @return the average of the values in values
+     */
     public static double getAverage(int values[])
     {
         double sum = 0;
